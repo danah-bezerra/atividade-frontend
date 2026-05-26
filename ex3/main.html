@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário FormData</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Cadastro de Aluno</h1>
+
+        <form id="formulario">
+
+            <div class="campo">
+                <label>Nome</label>
+                <input type="text" name="nome" id="nome">
+            </div>
+
+            <div class="campo">
+                <label>E-mail</label>
+                <input type="email" name="email" id="email">
+            </div>
+
+            <div class="campo">
+                <label>Curso</label>
+
+                <select name="curso" id="curso">
+                    <option value="">Selecione</option>
+                    <option value="ADS">ADS</option>
+                    <option value="SI">Sistemas de Informação</option>
+                    <option value="CC">Ciência da Computação</option>
+                </select>
+            </div>
+
+            <button type="submit">Enviar</button>
+
+        </form>
+
+        <div id="resultado"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

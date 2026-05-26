@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #d328dc, #feb47b);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+h1{
+    margin-bottom: 20px;
+}
+
+#cronometro{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.botoes button{
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.botoes button:hover{
+    opacity: 0.8;
+}
+
+#iniciar{
+    background-color: green;
+    color: white;
+}
+
+#pausar{
+    background-color: orange;
+    color: white;
+}
+
+#resetar{
+    background-color: red;
+    color: white;
+}
